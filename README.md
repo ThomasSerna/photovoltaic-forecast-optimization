@@ -1,5 +1,7 @@
 # Pronóstico solar y planificación de energía en un sistema aislado
 
+
+
 Este proyecto evalúa si los pronósticos de **Chronos-2**, sin entrenamiento
 adicional, mejoran el servicio energético frente a una referencia probabilística
 **beta**. El caso es semisintético y está contextualizado en el Centro Educativo
